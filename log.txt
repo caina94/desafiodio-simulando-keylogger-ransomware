@@ -1,0 +1,7 @@
+blteste
+abc
+senha
+teste
+[Key.delete]
+testando[Key.print_screen] essa estrutura
+sim
