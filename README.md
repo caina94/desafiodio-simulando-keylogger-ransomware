@@ -132,27 +132,27 @@ Para simular a exfiltração periódica de dados capturados, foi desenvolvido `k
 | :---: | :--- | :--- |
 | 1 | ![Criando pasta](imagens/criando-pasta.png) | Criação da pasta do projeto no OneDrive |
 | 2 | ![Ambiente](imagens/ambiente-desenvolvimento.png) | Abertura do VS Code no workspace do desafio |
-| 3 | ![Antivírus desabilitado](imagens/antivirus-desabilitado.jpg) | Desativação temporária da proteção em tempo real e na nuvem |
+| 3 | ![Antivírus desabilitado](imagens/antivirus-desabilitado.png) | Desativação temporária da proteção em tempo real e na nuvem |
 | 4 | ![Criando arquivos](imagens/criando-arquivos-projeto.png) | Estrutura inicial de pastas e scripts |
 | 5 | ![Instalando cryptography](imagens/erro-e-instalando-a-biblioteca-cryptography.png) | `ModuleNotFoundError` e instalação do `cryptography` |
-| 6 | ![Durante o desenvolvimento](imagens/durante-o-desenvolvimento.jpg) | Ajustes em `ransomware_teste.py` e `IndentationError` |
+| 6 | ![Durante o desenvolvimento](imagens/durante-o-desenvolvimento.png) | Ajustes em `ransomware_teste.py` e `IndentationError` |
 | 7 | ![Chave criada](imagens/chave-criada-porem-nao-funcionou-no-arquivo.png) | Estado de `arquivo_de_teste.txt` e saída de execução |
 | 8 | ![Arquivo chave](imagens/arquivo_chave.png) | Inspeção de `chave.key` e execuções no terminal |
 | 9 | ![Nota de resgate](imagens/arquivo_leiame.png) | Conferência de `LEIA ISSO.TXT` |
-| 10 | ![Ransomware executado](imagens/ramsonware-executado-com-sucesso.jpg) | Confirmação de criptografia no PowerShell |
-| 11 | ![Desenvolvendo descriptografia](imagens/desenvolvendo-a-descriptografia.jpg) | Implementação de `reverter_criptografia.py` |
-| 12 | ![Erro descriptografia](imagens/execucao-erro-descriptografia.jpg) | `IndentationError` durante teste de reversão |
+| 10 | ![Ransomware executado](imagens/ramsonware-executado-com-sucesso.png) | Confirmação de criptografia no PowerShell |
+| 11 | ![Desenvolvendo descriptografia](imagens/desenvolvendo-a-descriptografia.png) | Implementação de `reverter_criptografia.py` |
+| 12 | ![Erro descriptografia](imagens/execucao-erro-descriptografia.png) | `IndentationError` durante teste de reversão |
 | 13 | ![Correção descriptografia](imagens/correcao-codigo-e-execucao-descriptografia.png) | Restauração concluída de `arquivo_de_teste.txt` |
 | 14 | ![Criptografia revertida](imagens/criptografia-revertida.png) | Confirmação do conteúdo legível |
 | 15 | ![Erro keylogger](imagens/executando-keylloger-erro.png) | `SyntaxError` e `ModuleNotFoundError: pynput` |
 | 16 | ![Correção keylogger](imagens/correcao-codigo-keylloger.png) | Ajustes no código de `keylloger_teste.py` |
 | 17 | ![Instalação pynput](imagens/instalacao-pynput.png) | Instalação de `pynput` via `pip` |
-| 18 | ![Funcionando](imagens/funcionando.jpg) | Teste de funcionamento no ambiente |
+| 18 | ![Funcionando](imagens/funcionando.png) | Teste de funcionamento no ambiente |
 | 19 | ![Keylogger funcionando](imagens/keylloger-funcionando.png) | Validação de captura em `log.txt` |
 | 20 | ![Segundo plano pyw](imagens/rodando-keylloger-segundo-plano-pyw.png) | Teste e interrupção de `keylloger_teste.pyw` |
 | 21 | ![Teste segundo plano pyw](imagens/rodando-keylloger-segundo-plano-pyw-teste.png) | Conferência do log capturado com `.pyw` |
 | 22 | ![Senha de app Google](imagens/senha-apps-google.png) | Geração da senha de app de 16 caracteres |
-| 23 | ![secure-smtplib](imagens/secure-smtplib.jpg) | Verificação no terminal e revisão do código SMTP |
+| 23 | ![secure-smtplib](imagens/secure-smtplib.png) | Verificação no terminal e revisão do código SMTP |
 | 24 | ![Testando email](imagens/testando-keylloger-email.png) | Execução de `keylloger_email.py` com intervalo de 60s |
 | 25 | ![Keylogger funcional](imagens/keylogger-funcional.png) | Buffer de teste e envio por e-mail |
 | 26 | ![Teste envio email](imagens/testando-keylloger-email-envio.png) | Novo ciclo de digitação para teste de envio |
@@ -166,18 +166,18 @@ Para simular a exfiltração periódica de dados capturados, foi desenvolvido `k
 ### Ambiente e Preparação
 ![Criando pasta](imagens/criando-pasta.png)
 ![Ambiente](imagens/ambiente-desenvolvimento.png)
-![Antivírus desabilitado](imagens/antivirus-desabilitado.jpg)
+![Antivírus desabilitado](imagens/antivirus-desabilitado.png)
 ![Criando arquivos](imagens/criando-arquivos-projeto.png)
 
 ### Ransomware Simulado e Reversão
 ![Instalando cryptography](imagens/erro-e-instalando-a-biblioteca-cryptography.png)
-![Durante o desenvolvimento](imagens/durante-o-desenvolvimento.jpg)
+![Durante o desenvolvimento](imagens/durante-o-desenvolvimento.png)
 ![Chave criada](imagens/chave-criada-porem-nao-funcionou-no-arquivo.png)
 ![Arquivo chave](imagens/arquivo_chave.png)
 ![Nota de resgate](imagens/arquivo_leiame.png)
-![Ransomware executado](imagens/ramsonware-executado-com-sucesso.jpg)
-![Desenvolvendo descriptografia](imagens/desenvolvendo-a-descriptografia.jpg)
-![Erro descriptografia](imagens/execucao-erro-descriptografia.jpg)
+![Ransomware executado](imagens/ramsonware-executado-com-sucesso.png)
+![Desenvolvendo descriptografia](imagens/desenvolvendo-a-descriptografia.png)
+![Erro descriptografia](imagens/execucao-erro-descriptografia.png)
 ![Correção descriptografia](imagens/correcao-codigo-e-execucao-descriptografia.png)
 ![Criptografia revertida](imagens/criptografia-revertida.png)
 
@@ -185,12 +185,12 @@ Para simular a exfiltração periódica de dados capturados, foi desenvolvido `k
 ![Erro keylogger](imagens/executando-keylloger-erro.png)
 ![Correção keylogger](imagens/correcao-codigo-keylloger.png)
 ![Instalação pynput](imagens/instalacao-pynput.png)
-![Funcionando](imagens/funcionando.jpg)
+![Funcionando](imagens/funcionando.png)
 ![Keylogger funcionando](imagens/keylloger-funcionando.png)
 ![Segundo plano pyw](imagens/rodando-keylloger-segundo-plano-pyw.png)
 ![Teste segundo plano pyw](imagens/rodando-keylloger-segundo-plano-pyw-teste.png)
 ![Senha de app Google](imagens/senha-apps-google.png)
-![secure-smtplib](imagens/secure-smtplib.jpg)
+![secure-smtplib](imagens/secure-smtplib.png)
 ![Testando email](imagens/testando-keylloger-email.png)
 ![Keylogger funcional](imagens/keylogger-funcional.png)
 ![Teste envio email](imagens/testando-keylloger-email-envio.png)
@@ -229,5 +229,5 @@ __pycache__/
 
 1. **Revogar a senha de app do Google** visível em `imagens/senha-apps-google.png` e substituir `SENHA_EMAIL` por variável de ambiente em `keylogger/keylloger_email.py`.
 2. **Reativar a proteção em tempo real** do Microsoft Defender Antivírus após concluir os testes.
-3. **Conferir as extensões das 28 imagens** em `imagens/` (`.png` / `.jpg`) caso alguma não carregue no GitHub.
+3. **Conferir as 28 imagens** em `imagens/` (todas referenciadas como `.png`).
 4. **Publicar o repositório público no GitHub** e submeter o link + descrição na plataforma da DIO.
