@@ -207,20 +207,4 @@ Para simular a exfiltração periódica de dados capturados, foi desenvolvido `k
 * **Gestão de identidade e credenciais:** não deixar senhas/tokens hardcoded no código; usar variáveis de ambiente ou cofres e revogar senhas de app após o laboratório.
 * **Conscientização e resiliência:** validar anexos e executáveis, manter extensões visíveis, usar MFA resistente a phishing e manter backups offline/imutáveis (regra 3-2-1).
 
----
-
-## 9. Sugestão de `.gitignore`
-
-```gitignore
-# Chaves e logs gerados localmente
-*.key
-log.txt
-**/log.txt
-
-# Ambiente Python
-__pycache__/
-*.py[cod]
-.venv/
-```
-
 
