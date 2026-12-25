@@ -223,11 +223,4 @@ __pycache__/
 .venv/
 ```
 
----
 
-## 10. Checklist de Publicação e Entrega na DIO
-
-1. **Revogar a senha de app do Google** visível em `imagens/senha-apps-google.png` e substituir `SENHA_EMAIL` por variável de ambiente em `keylogger/keylloger_email.py`.
-2. **Reativar a proteção em tempo real** do Microsoft Defender Antivírus após concluir os testes.
-3. **Conferir as 28 imagens** em `imagens/` (todas referenciadas como `.png`).
-4. **Publicar o repositório público no GitHub** e submeter o link + descrição na plataforma da DIO.
